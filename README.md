@@ -30,6 +30,7 @@ Kadena, namely, Chainweb, our proof-of-work blockchain, and the smart contract l
 | 38  | [KIP-0038: Wallet RPC API kadena_getAccounts_v2](https://github.com/kda-community/KIPs/pull/71) | <img src="https://img.shields.io/badge/Status-Deployed-blue"></img>     |
 | 39  | [KIP-0039: Wallet RPC API kadena_getNetwork_v1](https://github.com/kda-community/KIPs/pull/71) | <img src="https://img.shields.io/badge/Status-Deployed-blue"></img>     |
 | 40  | [KIP-0040: Wallet RPC API kadena_getNetworks_v1](https://github.com/kda-community/KIPs/pull/71) | <img src="https://img.shields.io/badge/Status-Deployed-blue"></img>     |
+| 41  | [KIP-0041: ChainWeb / Kadena Post-quantum](https://github.com/kda-community/KIPs/pull/71) |<img src="https://img.shields.io/badge/Status-In%20Discussion-orange"></img>     |
 
 
 ## Status Key
